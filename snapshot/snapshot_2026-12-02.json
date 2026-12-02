@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "time": "06:50:54 KST",
+  "cash": 289670.21,
+  "positions": 0,
+  "portfolio_value": 289670.21,
+  "portfolio_return": "+189.67%",
+  "day_entries": 0,
+  "day_exits": 1,
+  "day_realized_pnl": 144.4,
+  "cumulative_trades": 259,
+  "cumulative_win_rate": "161/259 (62.2%)",
+  "cumulative_pnl": 189670.22,
+  "entries": [],
+  "exits": [
+    {
+      "ticker": "SOXS",
+      "strategy": "SHORT",
+      "entry": 42.09,
+      "exit": 45.7,
+      "shares": 40,
+      "pnl_pct": 8.58,
+      "pnl_dollar": 144.4,
+      "reason": "EXPIRED"
+    }
+  ],
+  "holdings": []
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "day_trades": 1,
+  "day_wins": 1,
+  "day_losses": 0,
+  "day_pnl": 144.4,
+  "cumulative_trades": 259,
+  "cumulative_wins": 161,
+  "cumulative_losses": 98,
+  "cumulative_win_rate": "62.2%",
+  "cumulative_pnl": 189670.22,
+  "details": [
+    {
+      "ticker": "SOXS",
+      "strategy": "SHORT",
+      "entry": 42.09,
+      "exit": 45.7,
+      "shares": 40,
+      "pnl_pct": 8.58,
+      "pnl_dollar": 144.4,
+      "reason": "EXPIRED"
+    }
+  ]
+}
